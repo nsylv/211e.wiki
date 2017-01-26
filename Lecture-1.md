@@ -8,7 +8,8 @@
 
 ***
 
-## Scope of this class <a name="scope-of-class"></a>
+<a name="scope-of-class"></a>
+## Scope of this class
 ### Enterprise vs. Standard
 You can think of these as server side vs client side (respectively)
 
@@ -17,18 +18,23 @@ You can think of these as server side vs client side (respectively)
 
 Our class will focus on the sections in blue: server side backend and connecting it to the database
 
-## Interfaces <a name="interfaces"></a>
-### Functional <a name="functional-interfaces"></a>
+<a name="interfaces"></a>
+## Interfaces
+<a name="functional-interfaces"></a>
+### Functional
 * only ONE abstract (public) method
 * _Example:_ `Runnable`
 
-### Default <a name="default-interface"></a>
+<a name="default-interface"></a>
+### Default
 * one or more methods with an implementation
 
-### Static <a name="static-interfaces"></a>
+<a name="static-interfaces"></a>
+### Static
 * one or more static methods
 
-## Next Time <a name="next-time"></a>
+<a name="next-time"></a>
+## Next Time
 * lambda expressions
 * streams (Collection streams, NOT `java.io` streams)
 * networking
